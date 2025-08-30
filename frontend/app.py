@@ -1045,6 +1045,8 @@ def video_generate(video_prompt,video_image,video_model,video_device,video_compu
 
         print(f'[video_generate] VIDEO_URL ... {VIDEO_URL}')
         logging.info(f'[video_generate] VIDEO_URL ... {VIDEO_URL}')
+        print(f'[video_generate] video_model ... {video_model}')
+        logging.info(f'[video_generate] video_model ... {video_model}')
 
         print(f'[video_generate] getting status ... ')
         logging.info(f'[video_generate] getting status ... ')
