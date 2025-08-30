@@ -177,7 +177,11 @@ async def generate(request: Request):
             logging.info(f'[{datetime.now().strftime("%Y-%m-%d %H:%M:%S")}] [generate_video] trying to generate video...')
             
             req_video_path = prompt_to_filename(req_data["video_prompt"])
+            print(f'[{datetime.now().strftime("%Y-%m-%d %H:%M:%S")}] [generate_video] req_video_path: {req_video_path}')
+            logging.info(f'[{datetime.now().strftime("%Y-%m-%d %H:%M:%S")}] [generate_video] req_video_path: {req_video_path}')      
 
+            print(f'[{datetime.now().strftime("%Y-%m-%d %H:%M:%S")}] [generate_video] req_data["video_model"]: {req_data["video_model"]}')
+            logging.info(f'[{datetime.now().strftime("%Y-%m-%d %H:%M:%S")}] [generate_video] req_data["video_model"]: {req_data["video_model"]}')
 
             result = generate_video(
                 req_data["video_prompt"],

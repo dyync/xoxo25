@@ -2197,7 +2197,7 @@ def create_app():
                             
                             video_prompt = gr.Textbox(placeholder=f'Two dragons fighting in space', value=f'Two dragons fighting in space', label="Video prompt", show_label=True, visible=True, lines=3)
 
-                            video_image = gr.Textbox(placeholder=f'sp5rk.png', value=f'sp5rk.png', label="Video promImaget", show_label=True, visible=True)
+                            video_image = gr.Textbox(placeholder=f'sp5rk.png', value=f'sp5rk.png', label="video_image", show_label=True, visible=True)
 
                             video_model=gr.Dropdown(defaults_frontend['video_models'], label="Model ID", info="Select a Video model")
 
